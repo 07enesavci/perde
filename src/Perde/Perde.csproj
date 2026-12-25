@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <AssemblyName>Perde</AssemblyName>
+    <RootNamespace>Perde</RootNamespace>
+    <AssemblyTitle>Perde</AssemblyTitle>
+    <Description>Seçtiğin pencere dışında ekranı karartır</Description>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>Assets\app.ico</ApplicationIcon>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Extensions" />
+    <Resource Include="Assets\app.ico" />
+    <InternalsVisibleTo Include="Perde.Tests" />
+  </ItemGroup>
+</Project>

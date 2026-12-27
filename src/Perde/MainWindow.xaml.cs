@@ -73,7 +73,7 @@ namespace Perde
         protected override void OnClosing(CancelEventArgs e)
         {
             base.OnClosing(e);
-            if (Application.Current == null || Dispatcher.HasShutdownStarted) return;
+            if (AppHost.Quitting || Application.Current == null || Dispatcher.HasShutdownStarted) return;
             e.Cancel = true;
             Hide();
             _curtain.Update();

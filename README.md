@@ -1,5 +1,9 @@
 # Perde
 
+[![CI](https://github.com/07enesavci/perde/actions/workflows/ci.yml/badge.svg)](https://github.com/07enesavci/perde/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/github/license/07enesavci/perde)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/07enesavci/perde?sort=semver)](https://github.com/07enesavci/perde/releases)
+
 Seçtiğin pencere dışında bütün ekranı karartan küçük bir Windows programı. Ders çalışırken, okurken, film izlerken gözün başka yere kaymaz.
 
 <img src="docs/perde.png" width="372" alt="Perde penceresi: karanlık ayarı, perdeyi indir düğmesi ve kısayollar">

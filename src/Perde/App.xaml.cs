@@ -41,7 +41,7 @@ namespace Perde
             var toggle = _tray.Add("Perdeyi indir", () => _curtain.SetDown(!_curtain.IsDown));
             _tray.Add("Pencereyi aç", ShowWindow);
             _tray.AddLine();
-            _tray.Add("Çık", Shutdown);
+            _tray.Add("Çık", AppHost.Quit);
             _tray.OnOpening(() => toggle.Text = _curtain.IsDown ? "Perdeyi kaldır" : "Perdeyi indir");
 
             _host.OnShowRequested(ShowWindow);

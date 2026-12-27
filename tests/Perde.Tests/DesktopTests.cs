@@ -157,9 +157,18 @@ namespace Perde.Tests
             var handle = new IntPtr(_main.Current.NativeWindowHandle);
             Wait.Until("gizlendi", () => !IsWindowVisible(handle));
             Assert.False(_app.Process.HasExited);
+            _windows.Front(_target);
             using var second = _app.Launch("");
             Assert.True(second.WaitForExit(10000));
             Wait.Until("geri geldi", () => IsWindowVisible(handle));
+            if (!Session.Locked) Wait.Until("öne geldi", () => TestWindows.GetForegroundWindow() == handle);
+        }
+
+        [Fact]
+        public void Oturum_kapanirken_ipucu_bosa_harcanmaz()
+        {
+            _app.EndSession();
+            Assert.Contains("\"TrayHintShown\":false", _app.ReadData("ayarlar.json"));
         }
 
         public void Dispose() { try { _app.Dispose(); } finally { _windows.Dispose(); } }
